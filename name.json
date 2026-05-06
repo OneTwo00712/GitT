@@ -1,0 +1,10 @@
+{
+  "company": "TechFlow Inc",
+  "location": {
+    "street": "123 Innovation Way",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip_code": "94105"
+  },
+  "employee_count": 150
+}

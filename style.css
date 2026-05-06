@@ -1,3 +1,35 @@
-h1{
-    color:aqua
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    font-family: Arial, sans-serif;
+    color: white;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.35), transparent 22%),
+        radial-gradient(circle at 80% 10%, rgba(255, 101, 132, 0.55), transparent 26%),
+        radial-gradient(circle at 75% 85%, rgba(30, 214, 255, 0.55), transparent 30%),
+        linear-gradient(135deg, #111827, #2563eb 45%, #7c3aed);
+    background-size: 160% 160%;
+    animation: colorFlow 12s ease-in-out infinite alternate;
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 8vw, 6rem);
+    text-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+@keyframes colorFlow {
+    from {
+        background-position: 0% 50%;
+    }
+
+    to {
+        background-position: 100% 50%;
+    }
 }
